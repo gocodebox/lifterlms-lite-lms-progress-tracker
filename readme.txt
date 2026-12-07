@@ -5,7 +5,7 @@ Tags: block, course, progress tracking, lessons, elearning, membership, learning
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 5.4
-Tested up to: 6.1
+Tested up to: 7.2
 Requires PHP: 7.3
 Stable tag: 0.1.1
 
